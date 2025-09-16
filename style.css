@@ -334,6 +334,30 @@ section {
   flex-direction: column;
 }
 
+/* Professional Skills: keep title at top and allow text to wrap within card */
+.professional-skills {
+  text-align: left;
+}
+.professional-skills .article-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.professional-skills article {
+  width: 100%;
+  transform: none;
+  align-items: flex-start;
+}
+.professional-skills article h3,
+.professional-skills article p {
+  text-align: left;
+  white-space: normal;
+  overflow: visible;
+  text-overflow: unset;
+  word-wrap: break-word;
+  overflow-wrap: anywhere;
+}
+
 .article-container {
   display: flex;
   flex-wrap: wrap;
