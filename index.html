@@ -4,13 +4,15 @@
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Brandon Novy - Computational Biophysicist portfolio" />
     <title>My Portfolio</title>
     <link rel="stylesheet" href="style.css" />
     <link rel="stylesheet" href="mediaqueries.css" />
   </head>
   <body>
+    <div class="site-container">
     <nav id="desktop-nav">
-      <div class="logo">Brandon Novy</div>
+      <div class="logo" aria-hidden="true"></div>
       <div>
         <ul class="nav-links">
           <li><a href="#about">About</a></li>
@@ -21,7 +23,7 @@
       </div>
     </nav>
     <nav id="hamburger-nav">
-      <div class="logo">Brandon Novy</div>
+      <div class="logo" aria-hidden="true"></div>
       <div class="hamburger-menu">
         <div class="hamburger-icon" onclick="toggleMenu()">
           <span></span>
@@ -70,6 +72,12 @@
             alt="My Github profile"
             class="icon"
             onclick="location.href='https://github.com/Brandon-Cole'"
+          />
+          <img
+            src="./assets/google_scholar.png"
+            alt="My Google Scholar profile"
+            class="icon"
+            onclick="location.href='https://scholar.google.com/citations?user=GM9ju-UAAAAJ&hl=en'"
           />
         </div>
       </div>
@@ -361,6 +369,27 @@
               >
                 Github
               </button>
+              <button
+                class="btn btn-color-2 project-btn"
+                onclick="location.href='https://www.biorxiv.org/content/10.1101/2025.02.25.640184v1'"
+              >
+                Preprint
+              </button>
+            </div>
+          </div>
+          
+          <!-- New Project: Molecular Dynamics for Drug Discovery -->
+          <div class="details-container color-container">
+            <div class="article-container">
+              <img
+                src="https://media.tenor.com/xBvgbbvylooAAAAM/molecular-simulation.gif"
+                alt="Molecular dynamics GIF"
+                class="project-img"
+              />
+            </div>
+            <h2 class="experience-sub-title project-title">Molecular Dynamics for Drug Discovery</h2>
+            <div class="btn-container">
+              <button class="btn btn-color-2 project-btn" onclick="location.href='#projects'">More</button>
             </div>
           </div>
     
@@ -511,5 +540,6 @@
       <p>Copyright &#169; 2024 Brandon Novy. All Rights Reserved.</p>
     </footer>
     <script src="script.js"></script>
+    </div>
   </body>
 </html>

@@ -9,10 +9,20 @@
 
 body {
   font-family: "Poppins", sans-serif;
+  background: #f6f7f8;
+  color: #222;
 }
 
 html {
   scroll-behavior: smooth;
+}
+
+:root{
+  --max-width: 1100px;
+  --gap: 2.5rem;
+  --muted: #666666;
+  --card-bg: #ffffff;
+  --accent: #0b5fff;
 }
 
 p {
@@ -34,9 +44,9 @@ nav,
 }
 
 nav {
-  justify-content: space-around;
+  justify-content: center;
   align-items: center;
-  height: 17vh;
+  padding: 1rem 0;
 }
 
 .nav-links {
@@ -149,15 +159,21 @@ a:hover {
 /* SECTIONS */
 
 section {
-  padding-top: 4vh;
-  height: 96vh;
-  margin: 0 10rem;
+  padding: 3.5rem 1rem;
+  margin: 0 auto;
   box-sizing: border-box;
   min-height: fit-content;
+  max-width: var(--max-width);
 }
 
 .section-container {
   display: flex;
+}
+
+.site-container{
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 1rem;
 }
 
 /* PROFILE SECTION */
@@ -165,14 +181,13 @@ section {
 #profile {
   display: flex;
   justify-content: center;
-  gap: 5rem;
-  height: 80vh;
+  gap: var(--gap);
 }
 
 .section__pic-container {
   display: flex;
-  height: 400px;
-  width: 400px;
+  height: 320px;
+  width: 320px;
   margin: auto 0;
 }
 
@@ -195,7 +210,7 @@ section {
 }
 
 .title {
-  font-size: 3rem;
+  font-size: 2.5rem;
   text-align: center;
 }
 
@@ -226,7 +241,7 @@ section {
   font-weight: 600;
   transition: all 300ms ease;
   padding: 1rem;
-  width: 8rem;
+  min-width: 8rem;
   border-radius: 2rem;
 }
 
@@ -297,7 +312,7 @@ section {
 .details-container {
   padding: 1.5rem;
   flex: 1;
-  background: white;
+  background: var(--card-bg);
   border-radius: 2rem;
   border: rgb(53, 53, 53) 0.1rem solid;
   border-color: rgb(163, 163, 163);
@@ -361,8 +376,8 @@ section {
 .article-container {
   display: flex;
   flex-wrap: wrap;
-  gap: 2.5rem; 
-  justify-content: flex-start; 
+  gap: 1.25rem;
+  justify-content: flex-start;
   text-align: left;
 }
 
@@ -381,7 +396,7 @@ article .icon {
 }
 
 article h3 {
-  font-size: 1.2rem; 
+  font-size: 1.1rem; 
   text-align: center; 
   margin: 0; 
   line-height: 1.5; 
@@ -405,8 +420,8 @@ article h3 {
 
 .project-img {
   border-radius: 2rem;
-  width: 90%;
-  height: 90%;
+  width: 100%;
+  height: auto;
 }
 
 .project-title {
@@ -425,7 +440,7 @@ article h3 {
   display: flex;
   justify-content: center;
   flex-direction: column;
-  height: 70vh;
+  padding-bottom: 3rem;
 }
 
 .contact-info-upper-container {
@@ -462,8 +477,8 @@ article h3 {
 /* FOOTER SECTION */
 
 footer {
-  height: 26vh;
-  margin: 0 1rem;
+  padding: 2rem 0;
+  margin: 0 1rem 2rem;
 }
 
 footer p {
