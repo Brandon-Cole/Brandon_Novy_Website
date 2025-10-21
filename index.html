@@ -4,13 +4,15 @@
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Brandon Novy - Computational Biophysicist portfolio" />
     <title>My Portfolio</title>
     <link rel="stylesheet" href="style.css" />
     <link rel="stylesheet" href="mediaqueries.css" />
   </head>
   <body>
+    <div class="site-container">
     <nav id="desktop-nav">
-      <div class="logo">Brandon Novy</div>
+      <div class="logo" aria-hidden="true"></div>
       <div>
         <ul class="nav-links">
           <li><a href="#about">About</a></li>
@@ -21,7 +23,7 @@
       </div>
     </nav>
     <nav id="hamburger-nav">
-      <div class="logo">Brandon Novy</div>
+      <div class="logo" aria-hidden="true"></div>
       <div class="hamburger-menu">
         <div class="hamburger-icon" onclick="toggleMenu()">
           <span></span>
@@ -50,7 +52,7 @@
         <div class="btn-container">
           <button
             class="btn btn-color-2"
-            onclick="window.open('./assets/12_30_24_Novy_Resume.pdf')"
+            onclick="window.open('./assets/9_16_25_Novy_Resume.pdf')"
           >
             Download Resume
           </button>
@@ -70,6 +72,12 @@
             alt="My Github profile"
             class="icon"
             onclick="location.href='https://github.com/Brandon-Cole'"
+          />
+          <img
+            src="./assets/google_scholar.png"
+            alt="My Google Scholar profile"
+            class="icon"
+            onclick="location.href='https://scholar.google.com/citations?user=GM9ju-UAAAAJ&hl=en'"
           />
         </div>
       </div>
@@ -95,8 +103,9 @@
               />
               <h3>Experience</h3>
               <p>
-                3rd Year Computational Biology Student <br />
-                • NIH T32 Training Grant Recipient <br />
+                  3rd Year Computational Biology Student <br />
+                  • NIH T32 Training Grant Recipient <br />
+                  • Data Science @ Design Therapeutics (San Diego, CA) <br />
               </p>
             </div>
             <div class="details-container">
@@ -257,74 +266,66 @@
                   <h3>Docker</h3>
                 </div>
               </article>
+              <article>
+                <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+                <div>
+                  <h3>Deep Learning</h3>
+                </div>
+              </article>
+              <article>
+                <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+                <div>
+                  <h3>Computer Vision</h3>
+                </div>
+              </article>
+              <article>
+                <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+                <div>
+                  <h3>Vendor Relations</h3>
+                </div>
+              </article>
+              <article>
+                <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+                <div>
+                  <h3>RAG</h3>
+                </div>
+              </article>
             </div>
           </div>
           <div class="details-container professional-skills" style="display: flex; justify-content: flex-start; align-items: stretch; flex-direction: column; max-width: 800px; margin: 0 auto;">
             <h2 class="experience-sub-title" style="text-align: center;">Professional Skills</h2>
             <div class="article-container" style="display: flex; flex-direction: column; gap: 1rem; width: 100%;">
-              <!-- Reverse order: -->
+              <!-- New first professional skill -->
               <article style="display: flex; align-items: flex-start; width: 100%; justify-content: space-between;">
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                  style="margin-right: 10px; flex-shrink: 0;"
-                />
+                <img src="./assets/checkmark.png" alt="Experience icon" class="icon" style="margin-right: 10px; flex-shrink: 0;" />
                 <div style="flex-grow: 1; display: flex; flex-direction: column; width: 100%;">
-                  <h3 style="margin: 0; text-align: left; word-wrap: break-word; overflow-wrap: break-word;">
-                    Computational Lead, Drug Discovery Center
-                  </h3>
-                  <p style="font-size: 0.9rem; font-weight: normal; color: #666; margin-top: 0.5rem; word-wrap: break-word; overflow-wrap: break-word; width: 100%; text-align: left;">
-                    Lead computational efforts for a drug-discovery center and regularly collaborate with companies to provide data-driven decisions for candidate purchasing (regularly >$10,000)
-                  </p>
+                  <h3 style="margin: 0; text-align: left; word-wrap: break-word; overflow-wrap: break-word;">Data Science and Comp Chem @ DesignTx</h3>
+                  <p style="font-size: 0.9rem; font-weight: normal; color: #666; margin-top: 0.5rem; word-wrap: break-word; overflow-wrap: break-word; width: 100%; text-align: left;">Designed and built end-to-end, cloud-based ETL pipelines and conducted biostatistical analysis for multimodal datasets using distributed task managers.</p>
                 </div>
               </article>
+
+              <!-- Computational Lead moved to second -->
               <article style="display: flex; align-items: flex-start; width: 100%; justify-content: space-between;">
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                  style="margin-right: 10px; flex-shrink: 0;"
-                />
+                <img src="./assets/checkmark.png" alt="Experience icon" class="icon" style="margin-right: 10px; flex-shrink: 0;" />
                 <div style="flex-grow: 1; display: flex; flex-direction: column; width: 100%;">
-                  <h3 style="margin: 0; text-align: left; word-wrap: break-word; overflow-wrap: break-word;">
-                    Team-Based Dev & Collaboration
-                  </h3>
-                  <p style="font-size: 0.9rem; font-weight: normal; color: #666; margin-top: 0.5rem; word-wrap: break-word; overflow-wrap: break-word; width: 100%; text-align: left;">
-                    Regularly collaborating with other student researchers to make distributable open-source software packages.
-                  </p>
+                  <h3 style="margin: 0; text-align: left; word-wrap: break-word; overflow-wrap: break-word;">Computational Lead, Drug Discovery Center</h3>
+                  <p style="font-size: 0.9rem; font-weight: normal; color: #666; margin-top: 0.5rem; word-wrap: break-word; overflow-wrap: break-word; width: 100%; text-align: left;">Lead computational efforts for a drug-discovery center and regularly collaborate with companies to provide data-driven decisions for candidate purchasing (regularly >$10,000)</p>
                 </div>
               </article>
+
               <article style="display: flex; align-items: flex-start; width: 100%; justify-content: space-between;">
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                  style="margin-right: 10px; flex-shrink: 0;"
-                />
+                <img src="./assets/checkmark.png" alt="Experience icon" class="icon" style="margin-right: 10px; flex-shrink: 0;" />
                 <div style="flex-grow: 1; display: flex; flex-direction: column; width: 100%;">
-                  <h3 style="margin: 0; text-align: left; word-wrap: break-word; overflow-wrap: break-word;">
-                    Graduate Teaching Assistant
-                  </h3>
-                  <p style="font-size: 0.9rem; font-weight: normal; color: #666; margin-top: 0.5rem; word-wrap: break-word; overflow-wrap: break-word; width: 100%; text-align: left;">
-                    Responsible for teaching graduate students classes in bioinformatics and intro-programming for pharmacy students.
-                  </p>
+                  <h3 style="margin: 0; text-align: left; word-wrap: break-word; overflow-wrap: break-word;">Graduate Teaching Assistant</h3>
+                  <p style="font-size: 0.9rem; font-weight: normal; color: #666; margin-top: 0.5rem; word-wrap: break-word; overflow-wrap: break-word; width: 100%; text-align: left;">Responsible for teaching graduate students classes in bioinformatics and intro-programming for pharmacy students.</p>
                 </div>
               </article>
+
               <article style="display: flex; align-items: flex-start; width: 100%; justify-content: space-between;">
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                  style="margin-right: 10px; flex-shrink: 0;"
-                />
+                <img src="./assets/checkmark.png" alt="Experience icon" class="icon" style="margin-right: 10px; flex-shrink: 0;" />
                 <div style="flex-grow: 1; display: flex; flex-direction: column; width: 100%;">
-                  <h3 style="margin: 0; text-align: left; word-wrap: break-word; overflow-wrap: break-word;">
-                    R-Markdown Tutor
-                  </h3>
-                  <p style="font-size: 0.9rem; font-weight: normal; color: #666; margin-top: 0.5rem; word-wrap: break-word; overflow-wrap: break-word; width: 100%; text-align: left;">
-                    Taught R programming to students in chemistry, statistics, and economics department during my undergraduate degree.
-                  </p>
+                  <h3 style="margin: 0; text-align: left; word-wrap: break-word; overflow-wrap: break-word;">R-Markdown Tutor</h3>
+                  <p style="font-size: 0.9rem; font-weight: normal; color: #666; margin-top: 0.5rem; word-wrap: break-word; overflow-wrap: break-word; width: 100%; text-align: left;">Taught R programming to students in chemistry, statistics, and economics department during my undergraduate degree.</p>
                 </div>
               </article>
             </div>
@@ -343,70 +344,73 @@
       <p class="section__text__p1">Browse My Recent</p>
       <h1 class="title">Projects</h1>
       <div class="experience-details-container">
-        <div class="about-containers">
-          <!-- Project One -->
+        <div class="about-containers projects-grid">
+          <!-- Project One: DELi -->
           <div class="details-container color-container">
             <div class="article-container">
-              <img
-                src="./assets/DELi_logo.png"
-                alt="Project 1"
-                class="project-img"
-              />
+              <img src="./assets/DELi_logo.png" alt="DELi" class="project-img" />
             </div>
             <h2 class="experience-sub-title project-title">Development of Software for Chemical Screening Data</h2>
             <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/Popov-Lab-UNC/DELi'"
-              >
-                Github
-              </button>
+              <button class="btn btn-color-2 project-btn" onclick="location.href='https://github.com/Popov-Lab-UNC/DELi'">Github</button>
+              <button class="btn btn-color-2 project-btn" onclick="location.href='https://www.biorxiv.org/content/10.1101/2025.02.25.640184v1'">Preprint</button>
             </div>
           </div>
-    
-          <!-- Project Two -->
+
+          <!-- Project Two: Molecular Dynamics for Drug Discovery -->
           <div class="details-container color-container">
             <div class="article-container">
-              <img
-                src="./assets/article_vector.jpg"
-                alt="Project 2"
-                class="project-img"
-              />
+              <img src="https://media.tenor.com/xBvgbbvylooAAAAM/molecular-simulation.gif" alt="Molecular dynamics GIF" class="project-img" />
             </div>
-            <h2 class="experience-sub-title project-title">NLP-Based Assessment of Misleading News Headlines</h2>
+            <h2 class="experience-sub-title project-title">Molecular Dynamics for Drug Discovery</h2>
             <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/Brandon-Cole/Good_News_Bad_News'"
-              >
-                Github
-              </button>
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://brandon-cole.github.io/Good_News_Bad_News/'"
-              >
-                Live Demo
-              </button>
+              <button class="btn btn-color-2 project-btn" onclick="location.href='https://www.sciencedirect.com/science/article/pii/S2001037025003307'">Paper 1</button>
+              <button class="btn btn-color-2 project-btn" onclick="location.href='https://pubs.acs.org/doi/10.1021/acs.analchem.5c03103'">Paper 2</button>
             </div>
           </div>
-    
-          <!-- Project Three -->
+
+          <!-- Project Three: Chemical Language Models for DEL-Based Hit Expansion -->
           <div class="details-container color-container">
             <div class="article-container">
-              <img
-                src="./assets/pub_fig.png"
-                alt="Project 3"
-                class="project-img"
-              />
+              <img src="./assets/53bp1_tsne.png" alt="Chemical Language Models" class="project-img" />
+            </div>
+            <h2 class="experience-sub-title project-title">Chemical Language Models for DEL-Based Hit Expansion</h2>
+            <div class="btn-container">
+              <button class="btn btn-color-2 project-btn" onclick="location.href='https://www.biorxiv.org/content/10.1101/2025.09.30.679600v1.abstract'">Preprint</button>
+            </div>
+          </div>
+
+          <!-- Project Four: Genome-Wide Screen -->
+          <div class="details-container color-container">
+            <div class="article-container">
+              <img src="./assets/pub_fig.png" alt="Project 3" class="project-img" />
             </div>
             <h2 class="experience-sub-title project-title">Analysis of Genome-Wide Screen to Examine Opioid Addiction</h2>
             <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://www.nature.com/articles/s41589-024-01705-2'"
-              >
-                Publication
-              </button>
+              <button class="btn btn-color-2 project-btn" onclick="location.href='https://www.nature.com/articles/s41589-024-01705-2'">Publication</button>
+            </div>
+          </div>
+
+          <!-- Project Five: Macrocyclic Modeling and Optimization -->
+          <div class="details-container color-container">
+            <div class="article-container">
+              <img src="https://i.pinimg.com/originals/12/2e/9b/122e9b52042cc6805c1a3d964801e5a0.gif" alt="Macrocyclic Modeling GIF" class="project-img" />
+            </div>
+            <h2 class="experience-sub-title project-title">Macrocyclic Modeling and Optimization</h2>
+            <div class="btn-container">
+              <button class="btn btn-color-2 project-btn" onclick="location.href='https://pubs.acs.org/doi/abs/10.1021/acs.jmedchem.5c01540'">Publication</button>
+            </div>
+          </div>
+
+          <!-- Project Six: NLP-Based (moved to last) -->
+          <div class="details-container color-container">
+            <div class="article-container">
+              <img src="./assets/article_vector.jpg" alt="Project 2" class="project-img" />
+            </div>
+            <h2 class="experience-sub-title project-title">NLP-Based Assessment of Misleading News Headlines</h2>
+            <div class="btn-container">
+              <button class="btn btn-color-2 project-btn" onclick="location.href='https://github.com/Brandon-Cole/Good_News_Bad_News'">Github</button>
+              <button class="btn btn-color-2 project-btn" onclick="location.href='https://brandon-cole.github.io/Good_News_Bad_News/'">Live Demo</button>
             </div>
           </div>
         </div>
@@ -419,55 +423,60 @@
       />
     
       <style>
-        /* Ensure buttons in all containers align across the section */
-        #projects .btn-container {
-          display: flex;
-          justify-content: center; /* Align buttons horizontally */
-          gap: 1rem; /* Space between the buttons */
-          margin-top: 1rem; /* Space between buttons and the content above */
+        /* Projects grid: 3 equal columns, responsive */
+        #projects .about-containers.projects-grid {
+          display: grid;
+          grid-template-columns: repeat(3, 1fr);
+          column-gap: 1.75rem;
+          row-gap: 3rem;
+          align-items: stretch;
+          grid-auto-rows: 1fr; /* make all rows equal height */
+          margin-bottom: 2.5rem;
         }
-    
-        /* Ensure the details container maintains original size but aligns content */
+
+        /* Card layout: keep equal heights and spacing. Restore clear border */
         #projects .details-container {
-          padding: 1.5rem;
-          background: white;
-          border-radius: 2rem;
-          border: rgb(53, 53, 53) 0.1rem solid;
-          border-color: rgb(163, 163, 163);
-          text-align: center;
+          padding: 1.25rem;
+          background: #fff;
+          border-radius: 1rem;
+          border: 1px solid rgb(163, 163, 163); /* more visible outline */
           display: flex;
           flex-direction: column;
-          justify-content: space-between; /* Ensure space between content and buttons */
-          height: auto; /* Allow natural height based on content */
-        }
-    
-        /* Make the .details-container use flex to allow for equal spacing */
-        #projects .experience-details-container {
-          display: flex;
           justify-content: space-between;
-          gap: 2rem; /* Space between project containers */
+          height: 100%; /* fill grid cell */
+        }
+
+        #projects .btn-container {
+          display: flex;
+          justify-content: center;
+          gap: 0.75rem;
+          margin-top: 1rem;
           flex-wrap: wrap;
         }
-    
-        /* Ensuring the images maintain a consistent size and are centered */
+
+        /* Image sizing inside cards: do not crop/zoom images; preserve aspect ratio */
         #projects .project-img {
-          max-width: 100%; /* Make sure the image doesn't overflow */
-          height: auto; /* Maintain aspect ratio */
-          object-fit: cover; /* Ensure the image covers the container without distortion */
-          margin-bottom: 1rem; /* Space between image and the title */
-          display: block; /* Ensures the image is treated as a block element */
-          margin-left: auto; /* Center the image horizontally */
-          margin-right: auto; /* Center the image horizontally */
+          width: auto;
+          max-width: 100%;
+          max-height: 160px; /* constrain height for consistent cards */
+          object-fit: contain; /* contain prevents cropping/zooming */
+          background: #f7f7f7;
+          padding: 0.35rem;
+          border-radius: 0.5rem;
+          margin: 0 auto 0.75rem auto;
+          display: block;
         }
-    
-        /* Align the project titles properly */
-        #projects .project-title {
-          margin: 1rem 0; /* Add margin above and below the title for spacing */
+
+        #projects .project-title { margin: 0.75rem 0; }
+
+        /* Responsive: 2 columns on medium screens, 1 column on small */
+        @media screen and (max-width: 1024px) {
+          #projects .about-containers.projects-grid { grid-template-columns: repeat(2, 1fr); }
         }
-    
-        /* Optional: Add some space between section content */
-        #projects {
-          margin-bottom: 2rem;
+
+        @media screen and (max-width: 600px) {
+          #projects .about-containers.projects-grid { grid-template-columns: 1fr; }
+          #projects .details-container { min-height: auto; }
         }
       </style>
     </section>
@@ -511,5 +520,6 @@
       <p>Copyright &#169; 2024 Brandon Novy. All Rights Reserved.</p>
     </footer>
     <script src="script.js"></script>
+    </div>
   </body>
 </html>
