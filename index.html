@@ -12,7 +12,7 @@
   <body>
     <div class="site-container">
     <nav id="desktop-nav">
-      <div class="logo" aria-hidden="true"></div>
+      <div class="logo">Brandon Novy</div>
       <div>
         <ul class="nav-links">
           <li><a href="#about">About</a></li>
@@ -23,7 +23,7 @@
       </div>
     </nav>
     <nav id="hamburger-nav">
-      <div class="logo" aria-hidden="true"></div>
+      <div class="logo">Brandon Novy</div>
       <div class="hamburger-menu">
         <div class="hamburger-icon" onclick="toggleMenu()">
           <span></span>
@@ -47,7 +47,7 @@
         <h1 class="title">Brandon Novy</h1>
         <p class="section__text__p2">Computational Biophysicst</p>
         <p class="section__text__p3">
-          Currently in the 3rd year of my PhD at UNC Chapel Hill
+          Currently in the 4th year of my PhD at UNC Chapel Hill
         </p>
         <div class="btn-container">
           <button
@@ -103,7 +103,7 @@
               />
               <h3>Experience</h3>
               <p>
-                  3rd Year Computational Biology Student <br />
+                  4th Year Computational Biology Student <br />
                   • NIH T32 Training Grant Recipient <br />
                   • Data Science @ Design Therapeutics (San Diego, CA) <br />
               </p>
@@ -290,6 +290,18 @@
                   <h3>RAG</h3>
                 </div>
               </article>
+              <article>
+                <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+                <div>
+                  <h3>Molecular Dynamics</h3>
+                </div>
+              </article>
+              <article>
+                <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+                <div>
+                  <h3>Rust</h3>
+                </div>
+              </article>
             </div>
           </div>
           <div class="details-container professional-skills" style="display: flex; justify-content: flex-start; align-items: stretch; flex-direction: column; max-width: 800px; margin: 0 auto;">
@@ -300,7 +312,7 @@
                 <img src="./assets/checkmark.png" alt="Experience icon" class="icon" style="margin-right: 10px; flex-shrink: 0;" />
                 <div style="flex-grow: 1; display: flex; flex-direction: column; width: 100%;">
                   <h3 style="margin: 0; text-align: left; word-wrap: break-word; overflow-wrap: break-word;">Data Science and Comp Chem @ DesignTx</h3>
-                  <p style="font-size: 0.9rem; font-weight: normal; color: #666; margin-top: 0.5rem; word-wrap: break-word; overflow-wrap: break-word; width: 100%; text-align: left;">Designed and built end-to-end, cloud-based ETL pipelines and conducted biostatistical analysis for multimodal datasets using distributed task managers.</p>
+                  <p style="font-size: 0.9rem; font-weight: normal; color: #666; margin-top: 0.5rem; word-wrap: break-word; overflow-wrap: break-word; width: 100%; text-align: left;">Designed and built end-to-end, cloud-based ETL pipelines and conducted biostatistical analysis for multimodal datasets using distributed task managers. I'm still an ongoing consultant for the team.</p>
                 </div>
               </article>
 
@@ -330,9 +342,8 @@
               </article>
             </div>
           </div>
-          
-          
-          
+        </div>
+      </div>
       <img
         src="./assets/arrow.png"
         alt="Arrow icon"
@@ -402,7 +413,30 @@
             </div>
           </div>
 
-          <!-- Project Six: NLP-Based (moved to last) -->
+          <!-- Project Six: PHENOMS -->
+          <div class="details-container color-container">
+            <div class="article-container">
+              <img src="./assets/phenoms.png" alt="PHENOMS analytical pipeline overview" class="project-img" />
+            </div>
+            <h2 class="experience-sub-title project-title">PHENOMS: Rust-Accelerated H-Bond Network Analysis</h2>
+            <div class="btn-container">
+              <button class="btn btn-color-2 project-btn" onclick="location.href='https://github.com/Brandon-Cole/PHENOMS'">Github</button>
+            </div>
+          </div>
+
+          <!-- Project Seven: Open-Source Contribution Showcase -->
+          <div class="details-container color-container">
+            <div class="article-container">
+              <img src="./assets/open_source.png" alt="Open source" class="project-img" />
+            </div>
+            <h2 class="experience-sub-title project-title">Open-Source Contributor</h2>
+            <div class="btn-container">
+              <button class="btn btn-color-2 project-btn" onclick="location.href='https://github.com/rdkit/rdkit/pull/9183'">Example PR</button>
+              <button class="btn btn-color-2 project-btn" onclick="location.href='https://github.com/Brandon-Cole'">Github</button>
+            </div>
+          </div>
+
+          <!-- Project Eight: NLP-Based (kept last) -->
           <div class="details-container color-container">
             <div class="article-container">
               <img src="./assets/article_vector.jpg" alt="Project 2" class="project-img" />
@@ -423,15 +457,19 @@
       />
     
       <style>
-        /* Projects grid: 3 equal columns, responsive */
+        /* Projects grid: 3 equal columns, responsive. Flexbox (not CSS grid) so an
+           incomplete last row centers itself instead of hugging the left edge. */
         #projects .about-containers.projects-grid {
-          display: grid;
-          grid-template-columns: repeat(3, 1fr);
+          display: flex;
+          flex-wrap: wrap;
+          justify-content: center;
+          align-items: stretch;
           column-gap: 1.75rem;
           row-gap: 3rem;
-          align-items: stretch;
-          grid-auto-rows: 1fr; /* make all rows equal height */
           margin-bottom: 2.5rem;
+        }
+        #projects .about-containers.projects-grid .details-container {
+          flex: 0 1 calc(33.333% - 1.1667rem);
         }
 
         /* Card layout: keep equal heights and spacing. Restore clear border */
@@ -444,6 +482,7 @@
           flex-direction: column;
           justify-content: space-between;
           height: 100%; /* fill grid cell */
+          min-height: 510px; /* normalize height across all rows, not just within a row */
         }
 
         #projects .btn-container {
@@ -471,12 +510,16 @@
 
         /* Responsive: 2 columns on medium screens, 1 column on small */
         @media screen and (max-width: 1024px) {
-          #projects .about-containers.projects-grid { grid-template-columns: repeat(2, 1fr); }
+          #projects .about-containers.projects-grid .details-container {
+            flex-basis: calc(50% - 0.875rem);
+          }
         }
 
         @media screen and (max-width: 600px) {
-          #projects .about-containers.projects-grid { grid-template-columns: 1fr; }
-          #projects .details-container { min-height: auto; }
+          #projects .about-containers.projects-grid .details-container {
+            flex-basis: 100%;
+            min-height: auto;
+          }
         }
       </style>
     </section>
